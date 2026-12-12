@@ -7,7 +7,7 @@ armazenar e organizar senhas de diferentes contas e plataformas
 
 1.1 - Quem será beneficiado?
 Pessoas que utilizam aparelhos célular, computadores, redes sociais ,aplicativo bancários e outro
- serviços que xigem senhas.  
+ serviços que exigem senhas.  
  
 1.2Como a computação pode contribuir?
 A computação pode contribuir po meio do desenvolvimento por meio do desenvolvimento de um sistema que permita cadastrar ,organizar,consultar e proteger as senhas . Também pode oferecer recursos para gerar senhas fortes e ajudar os usuários a mantert suas informações organizadas e seguras 
