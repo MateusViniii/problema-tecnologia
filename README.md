@@ -27,11 +27,65 @@ Diferentes plataformas solicitam informações semelhantes,como nome de serviço
 O sistema utilzará apenas as informações necessárias para o gerenciamento das senhas como nome da plataforma, nome de usuário e senha, sem armazenar dados desnecessários 
 
 2.4Definição de uma estratégia de solução.
+ Desenvolver um programa simples que permita cadastrar, consultar, e organizar senhas,  utilizando uma interface de fácil compreensão e mecanismo de proteção das informações 
 
 Etapa 3 – Representação da solução
-Elaboração de um fluxograma ou pseudocódigo.
-Identificação das entradas, processamento e saídas.
-Representação dos dados utilizados.
+3.1 Pseudocódigo 
+
+INÌCIO
+
+Exibir menu principal 
+
+1 - cadastrar senha
+2 - consultar senhas 
+3 - gerar senha 
+4 - sair 
+
+Ler opção do usuário 
+
+Se opção = 1
+    solicitar nome da plataforma 
+    solicitar nome de usuário 
+    solicitar senha 
+    armazenar informação com segurança 
+
+Se opção = 2
+    solicitar autenticação 
+    exibir senhas cadastradas 
+
+Se opção = 3
+    gerar uma senha forte 
+    exibir resultado 
+
+se opção = 4 
+    enecerrar programa 
+
+FIM 
+
+3.2 Identificação das entradas, processamento e saídas.
+
+Entrada: Nome da plataforma , 
+         nome de usuário,
+         senha e opção escolhida no menu
+
+Processamento: Cadastro
+               organização 
+               proteção e consulta das informações 
+
+Saída: confirmação de cadastro 
+       exibição das informações autorizadas 
+       geração de novas senhas 
+
+    
+3.3 Representação dos dados utilizados.
+
+Informação          tipo de dado 
+nome da plataforma - string
+nome de usuário    - string
+senha              - string
+data de cadastro   - date ou int
+
+
 Etapa 4 – Implementação ou prototipação
 Desenvolver solução em código, utilizando os conceitos estudados em sala de aula.
 Não é necessário desenvolver um sistema complexo, apenas que demonstre os conceitos de forma aplicada.
