@@ -1,5 +1,15 @@
 # problema-tecnologia
 Trabalho para obtenção de nota P3 na matéria de fundamentos da computação!
+Problema: gerenciamneto de senha 
+
+nome dos estudantes:Mateus Vinicius Santos Farias,Ruan Lucas Lopes do Nascimento,Werick Gabriel Marinho Veras,Marcus Vinicius Mesquita Pereira Rocha
+
+instituição: Universidade Federal Do Maranhão - UFMA
+Descrição do problema: Dificuldade no gerencimaneto de senhas como por exemplo de bancos,contas de sites, etc..
+
+Fundamnetos utilizdaos :Variáveis,dados,estrutura condicionais,estrutura de repetição, lista, dicionário entrada e saída de dados operadroes lógicos
+
+solução: Criação de um sistema que administra e organiza as senhas 
 
 Etapa 1 – Compreensão do problema
 Gerencimaneto de senhas : O problema identificado é a dificuldade de criar, 
@@ -131,4 +141,4 @@ while true:
 OBS: Esse é o mesmo cóidigo da pagina "resolução.py" apenas foi colado aqui para organização
 
 Etapa 5 – Reflexão crítica:
-Mateus vinicius : Na matéria de fundamentos da computação mion istrada pelo p´rofessor Rondineli Seba 
+Mateus vinicius : Na matéria de fundamentos da computação que foi ministra pelo professor Rondineli Seba foi possível aprendrer e praticar fundamentos essenciais da computação e do pensamneto lógico desde coisas mais básicas como conceitos de hardware e software um Heelo Word a coisas mais avançadas como esse projeto, também foi possível aprender como os computadores porcessam infomações e como os problemas podem ser divididos em etapas menores para facilitar a resolução a matéria de fundamnetos tmabém ensina a deixar o cotidiano mais leve com ajuda da computação 
