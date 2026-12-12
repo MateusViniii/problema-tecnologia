@@ -87,7 +87,48 @@ data de cadastro   - date ou int
 
 
 Etapa 4 – Implementação ou prototipação
-Desenvolver solução em código, utilizando os conceitos estudados em sala de aula.
-Não é necessário desenvolver um sistema complexo, apenas que demonstre os conceitos de forma aplicada.
+senhas = [ ]
+while true:
+    print("\n===== GERENCIADOR DE SENHAS =====")
+    print("1 - cadastrar senha")
+    print("2 - consultar senha")
+    print("3 - sair")
+
+    opção = input("Escolha uma -opção: ")
+
+    if opção == "1":
+        plataforma = input("nome da plataforma")
+        usuario = input("nome de usuário")
+        senha = input("digite a sneha")
+
+        cadastro = {
+            "plataforma": plataforma,
+            "usuário": usuario,
+            "senha": senha
+        }
+
+        senhas.append(cadastro)
+
+        print("senha cadastrada com sucesso ")
+
+    elif opção == "2":
+        if len(senhas) == 0:
+            print(" nenhuma senha cadastrada ")
+        else:
+            for cadastro in senhas:
+                print("\nplataforma:", cadastro["plataforma"])
+                print("usuário:", cadastro["usuario"])
+                print("senha:," cadastro["senha"])
+
+    elif opção == "3":
+        print("programa encerrado")
+        break
+
+    else:
+        print("opção inválida")
+
+
+OBS: Esse é o mesmo cóidigo da pagina "resolução.py" apenas foi colado aqui para organização
+
 Etapa 5 – Reflexão crítica:
-O que foi aprendido na disciplina, na forma de testemunho, por cada membro da equipe
+Mateus vinicius : Na matéria de fundamentos da computação mion istrada pelo p´rofessor Rondineli Seba 
