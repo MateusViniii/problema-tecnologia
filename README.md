@@ -1,4 +1,4 @@
-# P3-Fundamentos da computação-tecnologia- Gerenciadores de senhas
+# P3-Fundamentos da computação-tecnologia- Gerenciador de senhas
 Trabalho para obtenção de nota P3 na matéria de fundamentos da computação!
 Problema: gerenciamneto de senha 
 
